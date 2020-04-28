@@ -1,5 +1,3 @@
-# Whats the equivalent of XYZ of Python in JavaScript?
-
 # Strings
 ### Python:
 
