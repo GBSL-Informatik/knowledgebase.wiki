@@ -149,5 +149,5 @@ fruits.push('Banane') // ['Apple', 'Orange', 'Pfirsich', 'Banane']
 fruits.pop() // ['Apple', 'Orange', 'Pfirsich']
 
 // Erstes Element entfernen
-fruits.slice() // ['Orange', 'Pfirsich']
+fruits.shift() // ['Orange', 'Pfirsich']
 ```
