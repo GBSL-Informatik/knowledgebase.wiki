@@ -1,5 +1,5 @@
 - Python
-  - [Python Installieren OSX](../Install-Python-OSX)
-  - [Von Python zu JavaScript](../Whats-the-equivalent-of-XYZ-of-Python-in-JavaScript)
+  - [Python Installieren OSX](Install-Python-OSX)
+  - [Von Python zu JavaScript](Whats-the-equivalent-of-XYZ-of-Python-in-JavaScript)
 - Datenbanken
-  - [Beispieldatenbanken](../Beispiel-Datenbanken)
+  - [Beispieldatenbanken](Beispiel-Datenbanken)
