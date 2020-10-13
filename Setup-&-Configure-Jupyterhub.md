@@ -16,6 +16,13 @@ Install `oauthenticator` inside the python3 environment you chose to run tljh, b
 /opt/tljh/hub/bin/python3 -m pip install oauthenticator
 ```
 
+
+## Access the logs
+
+```sh
+journalctl -n 100 -f -u jupyterhub
+```
+
 To handle the special requirements of the gbsl response (in favor to create propper user names), we create our own authenticator within the installed oauthenticator package folder. Locate the package directory by running
 
 ```sh
