@@ -212,3 +212,20 @@ def generate_system_username(username):
         hash=userhash[:5]
     )
 ```
+
+
+
+## Reload config
+
+```sh
+tljh-config reload
+```
+
+
+
+## Use Dummy Authenticator
+
+```sh
+tljh-config set auth.type dummyauthenticator.DummyAuthenticator
+tljh-config set auth.DummyAuthenticator.password foobar
+```
